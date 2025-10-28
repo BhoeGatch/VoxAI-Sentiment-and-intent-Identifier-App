@@ -1,0 +1,62 @@
+{
+    "version": "1.2",
+    "name": "OTA & Corporate Travel VOC Analyzer",
+    "description": "Customer feedback analysis tool for OTA and corporate travel companies",
+    "analysis_settings": {
+        "max_reasons_per_message": 5,
+        "max_intents_per_message": 3,
+        "max_evidence_length": 100,
+        "sentiment_confidence_threshold": 0.3,
+        "conservative_scoring": true
+    },
+    "output_settings": {
+        "default_output_dir": "output",
+        "include_original_data": true,
+        "mask_pii": true,
+        "timestamp_format": "ISO8601"
+    },
+    "file_processing": {
+        "supported_formats": [
+            "csv",
+            "xlsx",
+            "xls",
+            "json"
+        ],
+        "default_message_column": "message",
+        "max_file_size_mb": 100,
+        "chunk_size": 1000
+    },
+    "shared_drive": {
+        "temp_dir": "temp",
+        "download_timeout": 30,
+        "cleanup_temp_files": true,
+        "supported_sources": [
+            "UNC paths (\\\\server\\share)",
+            "HTTP/HTTPS URLs",
+            "Google Drive URLs",
+            "SharePoint URLs"
+        ]
+    },
+    "risk_thresholds": {
+        "escalation_risk": {
+            "low": 0.3,
+            "medium": 0.6,
+            "high": 0.8
+        },
+        "churn_risk": {
+            "low": 0.2,
+            "medium": 0.5,
+            "high": 0.7
+        },
+        "regulatory_risk": {
+            "low": 0.1,
+            "medium": 0.4,
+            "high": 0.7
+        },
+        "chargeback_risk": {
+            "low": 0.2,
+            "medium": 0.5,
+            "high": 0.8
+        }
+    }
+}

@@ -1,0 +1,11 @@
+source_id,customer_name,message,date_received
+FEED001,John Smith,"The hotel room was absolutely terrible! The bed was dirty and the air conditioning didn't work. I demand a full refund!",2024-10-01
+FEED002,Sarah Johnson,"Excellent service from Delta Airlines. The flight was on time and the crew was very professional. Will definitely book again!",2024-10-01
+FEED003,Mike Brown,"My car rental reservation was cancelled at the last minute without any notification. Very disappointed with Hertz.",2024-10-02
+FEED004,Lisa Davis,"The website keeps crashing when I try to make a booking. This is very frustrating and I'm losing time.",2024-10-02
+FEED005,Tom Wilson,"Great experience with the Marriott hotel. Clean rooms and friendly staff. The breakfast was amazing too!",2024-10-03
+FEED006,Emma Garcia,"I've been waiting 3 weeks for my refund and nobody responds to my emails. This is unacceptable!",2024-10-03
+FEED007,David Lee,"The flight was delayed for 4 hours with no updates or compensation. Customer service was rude when I called.",2024-10-04
+FEED008,Anna Rodriguez,"Love the new mobile app! It's so easy to check in and manage my bookings. Keep up the good work!",2024-10-04
+FEED009,James Taylor,"My booking confirmation shows the wrong dates and I can't reach customer support. PNR ABC123.",2024-10-05
+FEED010,Maria Martinez,"The rental car had mechanical issues and broke down during my trip. Need compensation for the inconvenience.",2024-10-05

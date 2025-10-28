@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "customer": "Hotel Guest",
+        "message": "Room service was slow and the food was cold when it arrived. Not worth the $30 I paid.",
+        "channel": "email"
+    },
+    {
+        "id": 2,
+        "customer": "Frequent Flyer",
+        "message": "Amazing upgrade to business class! The lounge access was a nice touch. Thank you!",
+        "channel": "phone"
+    },
+    {
+        "id": 3,
+        "customer": "Car Renter",
+        "message": "The car smelled like smoke and had scratches that weren't noted during pickup. Very unprofessional.",
+        "channel": "chat"
+    },
+    {
+        "id": 4,
+        "customer": "Package Buyer",
+        "message": "The vacation package was perfect! Hotel, flights, and car rental all seamlessly coordinated.",
+        "channel": "survey"
+    },
+    {
+        "id": 5,
+        "customer": "Business Traveler",
+        "message": "My corporate account shows incorrect billing. The invoice doesn't match what was agreed upon.",
+        "channel": "email"
+    }
+]
